@@ -1,10 +1,11 @@
-### [Константы](/EVERYDAYHERO2000/rtui/wiki/Константы)
+[Константы](/EVERYDAYHERO2000/rtui/wiki/Константы)
 
 [Константы: микромодуль](/EVERYDAYHERO2000/rtui/wiki/Константы:-микромодуль)
 
 [Константы: цвет](/EVERYDAYHERO2000/rtui/wiki/Константы:-цвет)
 
-### [Блок](/EVERYDAYHERO2000/rtui/wiki/Блок)
+
+[Блок](/EVERYDAYHERO2000/rtui/wiki/Блок)
 
 [Блок: контент](/EVERYDAYHERO2000/rtui/wiki/Блок:-контент)
 
@@ -14,7 +15,8 @@
 
 [Блок: пакет](/EVERYDAYHERO2000/rtui/wiki/Блок:-пакет)
 
-### [Контент](/EVERYDAYHERO2000/rtui/wiki/Контент)
+
+[Контент](/EVERYDAYHERO2000/rtui/wiki/Контент)
 
 [Контент: оборудование](/EVERYDAYHERO2000/rtui/wiki/Контент:-оборудование)
 

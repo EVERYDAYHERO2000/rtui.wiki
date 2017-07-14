@@ -1,1 +1,1 @@
-Welcome to the rtui wiki!
+Welcome to the rtui wiki![текст](/ui)

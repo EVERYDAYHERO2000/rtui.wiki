@@ -32,3 +32,15 @@
 
 [Контент: игры](/EVERYDAYHERO2000/rtui/wiki/Контент:-игры)
 
+
+***
+
+[Услуга](/EVERYDAYHERO2000/rtui/wiki/Услуга)
+
+[Услуга: интернет](/EVERYDAYHERO2000/rtui/wiki/Услуга:-интернет)
+
+[Услуга: тв](/EVERYDAYHERO2000/rtui/wiki/Услуга:-тв)
+
+[Услуга: телефония](/EVERYDAYHERO2000/rtui/wiki/Услуга:-телефония)
+
+[Услуга: мобильная связь](/EVERYDAYHERO2000/rtui/wiki/Услуга:-мобильная-связь)

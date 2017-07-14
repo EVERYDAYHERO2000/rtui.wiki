@@ -1,3 +1,5 @@
 Welcome to the rtui wiki!
-[текст](/EVERYDAYHERO2000/rtui/wiki/Константы)
+[Константы](/EVERYDAYHERO2000/rtui/wiki/Константы)
+[Константы: микромодуль](/EVERYDAYHERO2000/rtui/wiki/Константы: микромодуль)
+[Константы: цвет](/EVERYDAYHERO2000/rtui/wiki/Константы: цвет)
 

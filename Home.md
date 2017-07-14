@@ -5,6 +5,8 @@
 [Константы: цвет](/EVERYDAYHERO2000/rtui/wiki/Константы:-цвет)
 
 
+***
+
 [Блок](/EVERYDAYHERO2000/rtui/wiki/Блок)
 
 [Блок: контент](/EVERYDAYHERO2000/rtui/wiki/Блок:-контент)
@@ -15,6 +17,8 @@
 
 [Блок: пакет](/EVERYDAYHERO2000/rtui/wiki/Блок:-пакет)
 
+
+***
 
 [Контент](/EVERYDAYHERO2000/rtui/wiki/Контент)
 

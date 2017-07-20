@@ -9,23 +9,3 @@
 7. в браузере открыть [http://0.0.0.0:6060/](http://0.0.0.0:6060/)
 
 `npm run build` – сборка проекта
-
-## Структура директорий
-
-```
-rtui/
-  README.md
-  node_modules/
-  package.json
-  public/
-    index.html
-    favicon.ico
-  src/
-    App.css
-    App.js
-    App.test.js
-    index.css
-    index.js
-    logo.svg
-```
-

@@ -9,3 +9,5 @@
 7. в браузере открыть [http://0.0.0.0:6060/](http://0.0.0.0:6060/)
 
 `npm run build` – сборка проекта
+
+[https://everydayhero2000.github.io/rtui/styleguide/index.html](https://everydayhero2000.github.io/rtui/styleguide/index.html) – demo

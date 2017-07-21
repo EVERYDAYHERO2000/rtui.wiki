@@ -1,9 +1,9 @@
 ## UI
 [ui: демо](https://everydayhero2000.github.io/rtui/styleguide/index.html)
 
-[ui: настройка](/ui__настройка)
+[ui: настройка](ui__настройка)
 
-[ui: константы](/ui__константы)
+[ui: константы](ui__константы)
 
 
 ## Услуга

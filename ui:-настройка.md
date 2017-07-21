@@ -16,6 +16,8 @@
 
 ```
 doc/
+	wiki/
+	img/
   ...
 build/
   ...
@@ -33,7 +35,9 @@ readme.md
 styleguide.config.js
 ```
 
-`doc/` – картинки для вики
+`doc/img` – картинки для вики
+
+`doc/wiki` – вики
 
 `src/components` – ui компоненты интерфейса
 

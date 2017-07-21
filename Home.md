@@ -1,4 +1,3 @@
-11111
 ## UI
 [ui: демо](https://everydayhero2000.github.io/rtui/styleguide/index.html)
 

@@ -18,7 +18,6 @@
 doc/
   wiki/
   img/
-  ...
 build/
   ...
 public/

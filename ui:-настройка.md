@@ -16,8 +16,8 @@
 
 ```
 doc/
-	wiki/
-	img/
+  wiki/
+  img/
   ...
 build/
   ...

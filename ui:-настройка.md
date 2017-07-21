@@ -6,7 +6,7 @@
 2. Забрать (clone/download) [rtui](https://github.com/EVERYDAYHERO2000/rtui)
 3. `cd {dir}` – в терминале перейти в локальную директорию rtui 
 4. `npm instal` – установить, тянет необходимые для сборки пакеты
-5. `less-watch-compiler` – компилирует src/components/components.less в src/components/components.css
+5. `less-watch-compiler` – компилирует src/components/components.less в src/components/components.css. Пока необходимо собирать каждый раз перед сборкой `npm run styleguide`
 6. `npm run styleguide` - запускает стайлгайд сервер dev, `npm run styleguide:build` – build
 7. в браузере открыть [http://0.0.0.0:6060/](http://0.0.0.0:6060/)
 

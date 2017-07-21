@@ -16,7 +16,6 @@
 
 ```
 doc/
-  wiki/
   img/
 build/
   ...
@@ -35,8 +34,6 @@ styleguide.config.js
 ```
 
 `doc/img` – картинки для вики
-
-`doc/wiki` – вики
 
 `src/components` – ui компоненты интерфейса
 

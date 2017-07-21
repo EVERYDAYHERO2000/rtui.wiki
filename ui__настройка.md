@@ -16,17 +16,28 @@
 
 ```
 doc/
-  img/
+    img/
 build/
-  ...
+    ...
 public/
-  ...
+    ...
 src/
-  components/
-  ...
+    components/
+        components.js
+        components.less
+        variabless.less
+        mixins.less
+        normolize.less
+        prefixer.less
+        comp/
+            comp.less
+            comp.js
+            readme.md
+        ...				
+    ...
 styleguide/
-  index.html
-  ...
+    index.html
+    ...
 package.json
 less-watch-compiler.config.json
 readme.md

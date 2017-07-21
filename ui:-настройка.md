@@ -1,3 +1,5 @@
+[https://everydayhero2000.github.io/rtui/styleguide/index.html](https://everydayhero2000.github.io/rtui/styleguide/index.html) – демо сборка
+
 ## Как завести
 
 1. Установить [node.js](https://nodejs.org/en/)
@@ -10,4 +12,6 @@
 
 `npm run build` – сборка проекта
 
-[https://everydayhero2000.github.io/rtui/styleguide/index.html](https://everydayhero2000.github.io/rtui/styleguide/index.html) – demo
+
+
+

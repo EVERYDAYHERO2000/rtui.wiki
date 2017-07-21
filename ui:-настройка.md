@@ -12,6 +12,40 @@
 
 `npm run build` – сборка проекта
 
+## Структура директорий
+
+```
+doc/
+  ...
+build/
+  ...
+public/
+  ...
+src/
+  components/
+  ...
+styleguide/
+  index.html
+  ...
+package.json
+less-watch-compiler.config.json
+readme.md
+styleguide.config.js
+```
+
+`doc/` – картинки для вики
+
+`src/components` – ui компоненты интерфейса
+
+`styleguide/index.html` – сборка ui
+
+`package.json` – настройка пакета
+
+`less-watch-compiler.config.json` – настройки для сборщика less в css
+
+`styleguide.config.js` – настройки для сборщика в `styleguide/`
+
+
 
 
 

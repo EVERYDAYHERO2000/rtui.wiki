@@ -17,8 +17,6 @@
 ```
 doc/
     img/
-build/
-    ...
 public/
     ...
 src/
@@ -34,7 +32,6 @@ src/
             comp.js
             readme.md
         ...				
-    ...
 styleguide/
     index.html
     ...

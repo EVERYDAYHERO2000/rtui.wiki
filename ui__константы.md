@@ -61,7 +61,7 @@
 
 `@opacity-m: 0.3;`
 
-`@opacity-l: 0.1;`
+`@opacity-l: 0.1;` – прозрачность для разделительных линий
 
 ### Слой
 Оформлены в виде миксинов в [mixins.less](https://github.com/EVERYDAYHERO2000/rtui/blob/master/src/components/mixins.less)

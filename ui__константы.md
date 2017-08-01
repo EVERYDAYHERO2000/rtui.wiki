@@ -42,16 +42,26 @@
 
 `@color-success: #2ecc71;` – цвет,  демонстрирующий корректность выполнения действия
 
-Цветовое кодирование [услуг](home#Услуга)
+~~Цветовое кодирование [услуг](home#Услуга)~~
 
-`@color-product-internet:#48BBAF;` – интернет
+~~`@color-product-internet:#48BBAF;` – интернет~~
 
-`@color-product-tv:#F96753;` – интерактивное тв 
+~~`@color-product-tv:#F96753;` – интерактивное тв~~ 
 
-`@color-product-phone:#F4864E;` – домашний телефон
+~~`@color-product-phone:#F4864E;` – домашний телефон~~
 
-`@color-product-mobile:#9478D1;` – мобильная связь
+~~`@color-product-mobile:#9478D1;` – мобильная связь~~
 
+### Прозрачность
+Шаг прозрачности для текста и разделительных линий. 
+
+`@opacity-xs: 0.7;`
+
+`@opacity-s: 0.5;`
+
+`@opacity-m: 0.3;`
+
+`@opacity-l: 0.1;`
 
 ### Слой
 Оформлены в виде миксинов в [mixins.less](https://github.com/EVERYDAYHERO2000/rtui/blob/master/src/components/mixins.less)
